@@ -148,3 +148,10 @@ The SVM model performed best with an accuracy of **98.02%** and an F1-score of *
 ## Author
 
 **Vignesh Gonda**
+
+## 🌐 Live Demo
+
+🔗 **Try the application here:**
+
+https://advanced-spam-detection-nlp-reqzpwzcfjb6lh8bmeqmee.streamlit.app/
+
